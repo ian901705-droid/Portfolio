@@ -23,4 +23,4 @@ Invitación de cumpleaños construida con HTML.
 - 📍 Maldonado, Uruguay
 - 📚 Actualmente estudiando: The Complete Full-Stack Web Development Bootcamp (Angela Yu)
 - 🎯 Objetivo: Conseguir mi primer trabajo como desarrollador web
-- 📫 Contacto: [tu email o linkedin acá]
+- 📫 Contacto: [ian901705@gmail.com]
